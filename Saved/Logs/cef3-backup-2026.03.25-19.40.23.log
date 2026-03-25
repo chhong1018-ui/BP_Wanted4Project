@@ -1,0 +1,5 @@
+[0326/042650.736:ERROR:gpu_init.cc(426)] Passthrough is not supported, GL is disabled
+[0326/044018.344:WARNING:dns_config_service_win.cc(712)] Failed to read DnsConfig.
+[0326/044018.369:WARNING:dns_config_service_win.cc(712)] Failed to read DnsConfig.
+[0326/044023.347:WARNING:dns_config_service_win.cc(712)] Failed to read DnsConfig.
+[0326/044023.381:WARNING:dns_config_service_win.cc(712)] Failed to read DnsConfig.
